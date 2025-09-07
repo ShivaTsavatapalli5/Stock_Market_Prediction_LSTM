@@ -22,7 +22,7 @@ The project visualizes stock price trends, training losses, and prediction accur
 ## 🗂 Dataset
 - **Source:** Tiingo API / AAPL.csv
 - **Ticker:** AAPL (Apple Inc.)
-- **Duration:** 2010 - 2023
+- **Duration:** 2018 - 2023
 - **Features Used:** `date`, `close`
 
 ---
@@ -40,8 +40,8 @@ The project visualizes stock price trends, training losses, and prediction accur
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/your-username/Stock-Market-Prediction.git
-cd Stock-Market-Prediction
+git clone https://github.com/ShivaTsavatapalli5/Stock_Market_Prediction_LSTM.git
+cd Stock_Market_Prediction_LSTM
 ```
 
 ### 2️⃣ Install Required Libraries
@@ -104,16 +104,11 @@ Stock-Market-Prediction/
 └── README.md
 ```
 
----
 
-## 📢 Future Enhancements
-- Use **GRU** and **Transformer-based models** for better accuracy.
-- Deploy the model as a **Flask / FastAPI app**.
-- Integrate **live stock price prediction**.
 
 ---
 
 ## 👨‍💻 Author
 **Shiva**  
-- 🔗 [LinkedIn](https://www.linkedin.com/)
-- 🐙 [GitHub](https://github.com/)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/shivatsavatapallia66a65249/)
+- 🐙 [GitHub](https://github.com/ShivaTsavatapalli5)
